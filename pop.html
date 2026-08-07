@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>サポートブック作成支援サービス｜発達障がい児のためのサポートブックづくりを一緒に</title>
+<style>
+  :root {
+    --teal: #4FA79C;
+    --teal-deep: #327D75;
+    --teal-light: #E4F3F1;
+    --navy: #2E3A44;
+    --blue: #3B78C2;
+    --blue-light: #E8F1FB;
+    --green: #6FA35C;
+    --green-deep: #4F7E3F;
+    --green-light: #EAF4E1;
+    --cream: #FCF8F1;
+    --cream-deep: #F5EEDF;
+    --coral: #E8785E;
+    --gold: #F2C14E;
+    --ink: #2E3A44;
+    --ink-soft: #5B6670;
+    --white: #FFFFFF;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+    line-height: 1.8;
+  }
+
+  img { max-width: 100%; display: block; }
+
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  a { color: inherit; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    background: var(--cream);
+    padding-bottom: 40px;
+  }
+
+  .hero-top {
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 8% 15%, rgba(79, 167, 156, 0.20), transparent 42%),
+      radial-gradient(circle at 92% 10%, rgba(59, 120, 194, 0.16), transparent 45%),
+      radial-gradient(circle at 18% 92%, rgba(242, 193, 78, 0.20), transparent 42%),
+      radial-gradient(circle at 85% 88%, rgba(111, 163, 92, 0.14), transparent 40%),
+      linear-gradient(180deg, var(--cream) 0%, var(--teal-light) 100%);
+    padding: 52px 0 44px;
+  }
+
+  .hero-flex {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    text-align: center;
+  }
+
+  .hero-text { text-align: center; }
+
+  .hero-bottom {
+    text-align: center;
+    padding-top: 40px;
+  }
+
+  .hero-visual {
+    position: relative;
+    width: 240px;
+    max-width: 68vw;
+    flex-shrink: 0;
+  }
+
+  .hero-blob {
+    position: absolute;
+    inset: -14%;
+    z-index: 0;
+    border-radius: 45% 55% 58% 42% / 50% 45% 55% 50%;
+    background:
+      radial-gradient(circle at 30% 30%, rgba(79, 167, 156, 0.45), transparent 60%),
+      radial-gradient(circle at 75% 70%, rgba(242, 193, 78, 0.4), transparent 55%),
+      radial-gradient(circle at 70% 20%, rgba(59, 120, 194, 0.3), transparent 55%);
+  }
+
+  .hero-illustration {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    filter: drop-shadow(0 14px 22px rgba(46, 58, 68, 0.2));
+  }
+
+  .sparkle {
+    position: absolute;
+    z-index: 2;
+    font-size: 26px;
+    animation: sparkle-float 3.2s ease-in-out infinite;
+  }
+
+  .sparkle.s1 { top: -4%; left: -10%; animation-delay: 0s; }
+  .sparkle.s2 { bottom: 10%; right: -12%; font-size: 22px; animation-delay: .7s; }
+  .sparkle.s3 { top: 46%; right: -16%; font-size: 19px; animation-delay: 1.4s; }
+
+  @keyframes sparkle-float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(8deg); }
+  }
+
+  @media (min-width: 760px) {
+    .hero-flex { flex-direction: row; text-align: left; gap: 44px; }
+    .hero-text { text-align: left; }
+    .hero-visual { width: 300px; }
+  }
+
+  .ribbon {
+    position: relative;
+    display: inline-block;
+    background: var(--teal);
+    color: var(--white);
+    font-weight: 700;
+    font-size: 13.5px;
+    padding: 10px 30px;
+    border-radius: 4px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 12px rgba(50, 125, 117, 0.25);
+  }
+
+  .ribbon::before, .ribbon::after {
+    content: "";
+    position: absolute;
+    bottom: -7px;
+    width: 0;
+    height: 0;
+    border-style: solid;
+  }
+
+  .ribbon::before {
+    left: 0;
+    border-width: 7px 0 0 9px;
+    border-color: transparent transparent transparent var(--teal-deep);
+  }
+
+  .ribbon::after {
+    right: 0;
+    border-width: 7px 9px 0 0;
+    border-color: transparent var(--teal-deep) transparent transparent;
+  }
+
+  .hero .kicker {
+    display: block;
+    font-size: clamp(14px, 3vw, 16px);
+    font-weight: 700;
+    color: var(--teal-deep);
+    margin-bottom: 6px;
+  }
+
+  .hero h1 {
+    font-size: clamp(28px, 6.2vw, 44px);
+    line-height: 1.5;
+    margin: 0;
+    color: var(--navy);
+    font-weight: 800;
+  }
+
+  .hero-divider {
+    width: 120px;
+    border: none;
+    border-top: 2px dashed rgba(46, 58, 68, 0.25);
+    margin: 22px auto;
+  }
+
+  .hero-tagline {
+    font-size: clamp(17px, 3.6vw, 22px);
+    font-weight: 800;
+    color: var(--navy);
+  }
+
+  .hero-tagline strong {
+    color: var(--blue);
+  }
+
+  .hero-sub {
+    max-width: 560px;
+    margin: 20px auto 0;
+    color: var(--ink);
+    font-size: 14.5px;
+  }
+
+  .cta-btn {
+    display: inline-block;
+    background: var(--teal);
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 17px;
+    padding: 16px 40px;
+    border-radius: 999px;
+    box-shadow: 0 10px 24px rgba(79, 167, 156, 0.35);
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+
+  .cta-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(79, 167, 156, 0.4);
+  }
+
+  .cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 28px;
+  }
+
+  /* ---------- Feature row ---------- */
+  .feature-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+
+  .feature-box {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 22px 12px;
+    text-align: center;
+    box-shadow: 0 4px 16px rgba(46, 58, 68, 0.07);
+  }
+
+  .feature-box .icon-circle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--teal-light);
+    color: var(--teal-deep);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin: 0 auto 10px;
+  }
+
+  .feature-box .icon-photo {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    overflow: hidden;
+    margin: 0 auto 10px;
+    box-shadow: 0 4px 10px rgba(46, 58, 68, 0.15);
+  }
+
+  .feature-box .icon-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .feature-box .label {
+    font-size: 13.5px;
+    font-weight: 800;
+    color: var(--navy);
+  }
+
+  @media (max-width: 560px) {
+    .feature-box .label { font-size: 12px; }
+  }
+
+  /* ---------- Sections ---------- */
+  section { padding: 52px 0; }
+
+  .section-title {
+    text-align: center;
+    font-size: clamp(20px, 4vw, 26px);
+    font-weight: 800;
+    color: var(--navy);
+    margin: 0 0 8px;
+  }
+
+  .section-lead {
+    text-align: center;
+    color: var(--ink-soft);
+    font-size: 14px;
+    margin: 0 0 36px;
+  }
+
+  /* ---------- Pain points ---------- */
+  .card-list {
+    display: grid;
+    gap: 16px;
+  }
+
+  .pain-card, .learn-card {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    background: var(--white);
+    border-radius: 16px;
+    padding: 20px 22px;
+    box-shadow: 0 4px 16px rgba(46, 58, 68, 0.07);
+  }
+
+  .pain-card .icon, .learn-card .icon {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--blue-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+  }
+
+  .pain-card p, .learn-card p {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--ink);
+  }
+
+  .learn-card h3 {
+    margin: 0 0 4px;
+    font-size: 15px;
+    color: var(--ink);
+  }
+
+  .learn-card p { color: var(--ink-soft); font-size: 13.5px; }
+
+  .pain-note {
+    text-align: center;
+    margin-top: 28px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--teal-deep);
+  }
+
+  .pain-visual {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 4px;
+  }
+
+  .pain-visual img {
+    width: 120px;
+  }
+
+  /* ---------- Service intro ---------- */
+  .service-lead {
+    text-align: center;
+    max-width: 620px;
+    margin: 0 auto 24px;
+    font-size: 15px;
+    color: var(--ink-soft);
+  }
+
+  .service-lead strong { color: var(--teal-deep); }
+
+  .service-visual {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .service-visual img {
+    width: 160px;
+  }
+
+  /* ---------- Plans ---------- */
+  .plan-grid {
+    display: grid;
+    gap: 20px;
+  }
+
+  .plan-card {
+    position: relative;
+    background: var(--white);
+    border-radius: 20px;
+    padding: 28px clamp(20px, 5vw, 30px) 26px;
+    box-shadow: 0 8px 24px rgba(46, 58, 68, 0.08);
+    border: 2px solid transparent;
+  }
+
+  .plan-card.featured {
+    border-color: var(--teal);
+  }
+
+  .plan-badge {
+    display: inline-block;
+    background: var(--teal);
+    color: var(--white);
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 4px 14px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+  }
+
+  .plan-card h3 {
+    margin: 0 0 4px;
+    font-size: 18px;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+
+  .plan-card h3 .plan-name {
+    font-weight: 800;
+    color: var(--teal-deep);
+  }
+
+  .plan-meta {
+    font-size: 13px;
+    color: var(--ink-soft);
+    margin-bottom: 6px;
+  }
+
+  .plan-price {
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--navy);
+    margin-bottom: 18px;
+  }
+
+  .plan-detail {
+    list-style: none;
+    margin: 0 0 20px;
+    padding: 0;
+  }
+
+  .plan-detail li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: 13.5px;
+    color: var(--ink);
+    margin-bottom: 10px;
+  }
+
+  .plan-detail li:last-child { margin-bottom: 0; }
+
+  .plan-detail .emoji { flex-shrink: 0; }
+
+  .plan-for {
+    background: var(--green-light);
+    border-radius: 14px;
+    padding: 16px 18px;
+  }
+
+  .plan-for .label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--green-deep);
+    margin-bottom: 8px;
+  }
+
+  .plan-for ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .plan-for li {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    font-size: 13px;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+
+  .plan-for li:last-child { margin-bottom: 0; }
+
+  .plan-for .check {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--white);
+    color: var(--green-deep);
+    font-size: 11px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 1px 3px rgba(46, 58, 68, 0.12);
+  }
+
+  /* ---------- Apply steps ---------- */
+  .step-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 16px;
+  }
+
+  .step-item {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 22px 18px;
+    text-align: center;
+    box-shadow: 0 4px 16px rgba(46, 58, 68, 0.07);
+  }
+
+  .step-item .num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--teal);
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 12px;
+  }
+
+  .step-item h3 {
+    margin: 0 0 4px;
+    font-size: 14.5px;
+    color: var(--ink);
+  }
+
+  .step-item p {
+    margin: 0;
+    font-size: 12.5px;
+    color: var(--ink-soft);
+  }
+
+  /* ---------- Instructor ---------- */
+  .instructor {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    background: var(--blue-light);
+    border-radius: 24px;
+    padding: 32px clamp(20px, 5vw, 40px);
+  }
+
+  .instructor-photo {
+    flex-shrink: 0;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: var(--white);
+    border: 4px solid var(--white);
+    box-shadow: 0 6px 18px rgba(46, 58, 68, 0.15);
+  }
+
+  .instructor-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+  }
+
+  .instructor-body .name {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--navy);
+    margin: 0 0 6px;
+  }
+
+  .instructor-body .role {
+    display: inline-block;
+    background: var(--navy);
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+  }
+
+  .instructor-body p {
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    margin: 0 0 12px;
+  }
+
+  .instructor-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .instructor-tags .tag {
+    background: var(--white);
+    color: var(--teal-deep);
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+  }
+
+  @media (max-width: 560px) {
+    .instructor-tags { justify-content: center; }
+    .instructor { flex-direction: column; text-align: center; }
+  }
+
+  /* ---------- Apply / final CTA ---------- */
+  .apply {
+    text-align: center;
+    background: linear-gradient(135deg, var(--teal) 0%, var(--teal-deep) 100%);
+    border-radius: 24px;
+    padding: 48px clamp(20px, 5vw, 48px);
+    color: var(--white);
+  }
+
+  .apply .section-title { color: var(--white); }
+
+  .apply p { color: rgba(255,255,255,0.97); font-size: 14px; }
+
+  .apply-visual {
+    display: flex;
+    justify-content: center;
+    margin: -12px 0 4px;
+  }
+
+  .apply-visual img {
+    width: 140px;
+    filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.18));
+  }
+
+  .apply .cta-btn.line {
+    background: #06C755;
+    color: var(--white);
+    box-shadow: 0 10px 24px rgba(6, 199, 85, 0.35);
+  }
+
+  .apply-note {
+    margin-top: 22px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.95);
+  }
+
+  footer {
+    text-align: center;
+    padding: 28px 24px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--navy);
+    background: var(--teal-light);
+  }
+
+  footer .foot-brand {
+    margin-top: 4px;
+    font-weight: 400;
+    color: var(--ink-soft);
+  }
+
+  footer .foot-links {
+    margin-top: 8px;
+    font-weight: 400;
+  }
+
+  footer .foot-links a {
+    text-decoration: underline;
+    margin: 0 8px;
+    color: var(--teal-deep);
+  }
+
+  /* ---------- Sticky mobile CTA ---------- */
+  .sticky-cta {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 10;
+    background: var(--white);
+    padding: 12px 20px;
+    box-shadow: 0 -4px 20px rgba(46, 58, 68, 0.15);
+    display: none;
+    text-align: center;
+  }
+
+  .sticky-cta .cta-btn {
+    width: 100%;
+    font-size: 15px;
+    padding: 14px;
+    background: #06C755;
+    box-shadow: none;
+  }
+
+  @media (max-width: 640px) {
+    .sticky-cta { display: block; }
+    body { padding-bottom: 78px; }
+  }
+
+  @media (max-width: 560px) {
+    .feature-row { grid-template-columns: 1fr; }
+  }
+
+  @media (min-width: 720px) {
+    .plan-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  /* ---------- Info banner ---------- */
+  .info-banner {
+    background: var(--teal-light);
+    padding: 22px 24px;
+    text-align: center;
+  }
+
+  .info-banner p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--ink);
+    line-height: 1.8;
+  }
+
+  .info-banner a {
+    color: var(--teal-deep);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  /* ---------- Discount ---------- */
+  #discount {
+    background: linear-gradient(180deg, var(--cream) 0%, #FBEAE1 100%);
+  }
+
+  .discount-flex {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .discount-photo {
+    flex-shrink: 0;
+    width: 150px;
+  }
+
+  .discount-photo img {
+    width: 100%;
+    border-radius: 50%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center 12%;
+    border: 4px solid var(--white);
+    box-shadow: 0 10px 24px rgba(46, 58, 68, 0.15);
+  }
+
+  .discount-cards {
+    display: grid;
+    gap: 18px;
+    width: 100%;
+  }
+
+  .discount-card {
+    position: relative;
+    background: var(--white);
+    border-radius: 18px;
+    padding: 24px 22px;
+    box-shadow: 0 6px 18px rgba(46, 58, 68, 0.08);
+  }
+
+  .discount-badge {
+    display: inline-block;
+    background: var(--coral);
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    padding: 5px 14px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+  }
+
+  .discount-card h3 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--ink);
+  }
+
+  .discount-card p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--ink-soft);
+  }
+
+  .discount-note {
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--ink-soft);
+    margin-top: 22px;
+  }
+
+  @media (min-width: 760px) {
+    .discount-flex { flex-direction: row; align-items: flex-start; gap: 36px; }
+    .discount-cards { grid-template-columns: repeat(2, 1fr); flex: 1; }
+  }
+</style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="hero-top">
+      <div class="wrap hero-flex">
+        <div class="hero-text">
+          <span class="ribbon">一緒に伴走する個別サポート</span>
+          <span class="kicker">発達障がい児のための</span>
+          <h1>サポートブック作成支援サービス</h1>
+          <hr class="hero-divider">
+          <p class="hero-tagline">
+            「一人で頑張る」から<br>
+            <strong>「一緒につくる」</strong>へ。
+          </p>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-blob"></div>
+          <img class="hero-illustration" src="assets/images/irasutoya-hero-ehon.png" alt="絵本を読み聞かせる親子のイラスト">
+          <span class="sparkle s1">✨</span>
+          <span class="sparkle s2">⭐</span>
+          <span class="sparkle s3">💛</span>
+        </div>
+      </div>
+    </div>
+    <div class="wrap hero-bottom">
+      <p class="hero-sub">
+        講師と一対一で対話しながら、お子様の特性や強みを整理し、支援者に「伝わる」サポートブックづくりを最後まで伴走します。
+      </p>
+      <div class="cta-group">
+        <a class="cta-btn" href="https://lin.ee/Wn8brCS" target="_blank" rel="noopener">公式LINEで相談・申し込む</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="info-banner">
+    <p>
+      「サポートブックって何？」と思った方は、<br>
+      <a href="support-book-lp.html">「わが子の応援団を増やす　発達障がい児のためのサポートブック作成講座」</a>を受講ください。
+    </p>
+  </div>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="feature-row">
+        <div class="feature-box">
+          <div class="icon-circle">🤝</div>
+          <div class="label">個別サポート</div>
+        </div>
+        <div class="feature-box">
+          <div class="icon-photo"><img src="assets/images/irasutoya-online-meeting.png" alt="オンライン相談のイラスト"></div>
+          <div class="label">オンライン対応</div>
+        </div>
+        <div class="feature-box">
+          <div class="icon-circle">📋</div>
+          <div class="label">選べる3プラン</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pain">
+    <div class="wrap">
+      <div class="pain-visual">
+        <img src="assets/images/irasutoya-worried-woman.png" alt="一人で悩む女性のイラスト">
+      </div>
+      <h2 class="section-title">こんなお悩みはありませんか？</h2>
+      <div class="card-list">
+        <div class="pain-card">
+          <div class="icon">😔</div>
+          <p>一人で進めていると途中で止まってしまう</p>
+        </div>
+        <div class="pain-card">
+          <div class="icon">💭</div>
+          <p>誰かと話しながら整理したい</p>
+        </div>
+        <div class="pain-card">
+          <div class="icon">😟</div>
+          <p>支援者に伝わる内容になっているか不安</p>
+        </div>
+      </div>
+      <p class="pain-note">一人で抱え込まず、一緒に整理しましょう</p>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="wrap">
+      <h2 class="section-title">このサービスでできること</h2>
+      <div class="service-visual">
+        <img src="assets/images/irasutoya-parents-watching.png" alt="笑顔で子供を見守る親子のイラスト">
+      </div>
+      <p class="service-lead">
+        講師が一緒にお子様のこれまでや特性を整理しながら、サポートブックの作成を<strong>「伝わるカタチ」</strong>になるようサポートします。
+      </p>
+      <div class="card-list">
+        <div class="learn-card">
+          <div class="icon">🧩</div>
+          <div>
+            <h3>必要な情報が整理できる</h3>
+            <p>客観的な視点を取り入れることで、特性や強みを整理できます。</p>
+          </div>
+        </div>
+        <div class="learn-card">
+          <div class="icon">🗣️</div>
+          <div>
+            <h3>支援者に伝わる表現になる</h3>
+            <p>専門家や支援者に「伝わりやすい」言葉選びを一緒に考えます。</p>
+          </div>
+        </div>
+        <div class="learn-card">
+          <div class="icon">🏆</div>
+          <div>
+            <h3>最後まで完成させやすくなる</h3>
+            <p>一人で悩まず伴走者がいることで、挫折せず完成を目指せます。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans">
+    <div class="wrap">
+      <h2 class="section-title">サポートプラン</h2>
+      <p class="section-lead">ご希望やペースに合わせて、3つのプランからお選びいただけます</p>
+      <div class="plan-grid">
+        <div class="plan-card featured">
+          <span class="plan-badge">おすすめ</span>
+          <h3><span class="plan-name">フルサポート</span>：完成まで伴走してほしい方</h3>
+          <div class="plan-meta">1時間×3回セッション</div>
+          <div class="plan-price">¥12,000</div>
+          <ul class="plan-detail">
+            <li><span class="emoji">🗓️</span>1時間×3回のセッションで段階的に進行</li>
+            <li><span class="emoji">💬</span>対話しながらテンプレートへ入力</li>
+            <li><span class="emoji">🏆</span>仕上げまで伴走し、納得の一冊が完成</li>
+          </ul>
+          <div class="plan-for">
+            <span class="label">こんな方へ</span>
+            <ul>
+              <li><span class="check">✓</span>全行程をプロと一緒に進めたい</li>
+              <li><span class="check">✓</span>確実に一冊を完成させたい</li>
+            </ul>
+          </div>
+        </div>
+        <div class="plan-card">
+          <h3><span class="plan-name">導入サポート</span>：全体像を整理したい方</h3>
+          <div class="plan-meta">60分セッション</div>
+          <div class="plan-price">¥5,000</div>
+          <ul class="plan-detail">
+            <li><span class="emoji">🪧</span>60分で全項目を一緒に整理</li>
+            <li><span class="emoji">✒️</span>対話を通じて書く内容の骨子を作成</li>
+            <li><span class="emoji">👤</span>仕上げはご自身のペースで進行</li>
+          </ul>
+          <div class="plan-for">
+            <span class="label">こんな方へ</span>
+            <ul>
+              <li><span class="check">✓</span>まず方向性を決めたい</li>
+              <li><span class="check">✓</span>書く内容を整理したい</li>
+            </ul>
+          </div>
+        </div>
+        <div class="plan-card">
+          <h3><span class="plan-name">クイックサポート</span>：一部だけ相談したい方</h3>
+          <div class="plan-meta">30分セッション</div>
+          <div class="plan-price">¥3,000</div>
+          <ul class="plan-detail">
+            <li><span class="emoji">⚡</span>30分で気になる疑問を解消</li>
+            <li><span class="emoji">❓</span>わからない部分だけを相談</li>
+            <li><span class="emoji">📄</span>他のテンプレートにも柔軟に対応</li>
+          </ul>
+          <div class="plan-for">
+            <span class="label">こんな方へ</span>
+            <ul>
+              <li><span class="check">✓</span>この項目だけ相談したい</li>
+              <li><span class="check">✓</span>少しだけアドバイスが欲しい</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="discount">
+    <div class="wrap">
+      <h2 class="section-title">口コミご協力で割引に</h2>
+      <p class="section-lead">体験談を共有していただける方には、感謝を込めて特別価格でご案内しています</p>
+      <div class="discount-flex">
+        <div class="discount-photo">
+          <img src="assets/images/photo-akiko-pointing.jpg" alt="ご案内する講師の様子">
+        </div>
+        <div class="discount-cards">
+          <div class="discount-card">
+            <span class="discount-badge">5%OFF</span>
+            <h3>アンケート回答コース</h3>
+            <p>ご利用後にアンケートへ回答いただき、年代・イニシャル・お子さんの背景(例:ASDの小学生など)を添えた感想をLP・SNSに掲載する許可をいただいた方</p>
+          </div>
+          <div class="discount-card">
+            <span class="discount-badge">50%OFF</span>
+            <h3>インタビューコース</h3>
+            <p>オンラインで対談形式のインタビューを受けていただき、その内容をSNS・LPに公開する許可をいただいた方</p>
+          </div>
+        </div>
+      </div>
+      <p class="discount-note">※ 掲載内容は事前に確認いただいた上で公開します。詳細はお申し込み時にご案内します。</p>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <h2 class="section-title">お申し込みの流れ</h2>
+      <p class="section-lead">まずは最初の一歩を、一緒に踏み出しましょう</p>
+      <div class="step-list">
+        <div class="step-item">
+          <span class="num">1</span>
+          <h3>お申し込み</h3>
+          <p>公式LINEより</p>
+        </div>
+        <div class="step-item">
+          <span class="num">2</span>
+          <h3>日程調整</h3>
+          <p>ご都合の良い日時を決定</p>
+        </div>
+        <div class="step-item">
+          <span class="num">3</span>
+          <h3>セッション</h3>
+          <p>Zoom等でお話ししながら作成</p>
+        </div>
+        <div class="step-item">
+          <span class="num">4</span>
+          <h3>完成</h3>
+          <p>ご自身のペースで仕上げ</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="instructor">
+    <div class="wrap">
+      <h2 class="section-title">講師紹介</h2>
+      <div class="instructor">
+        <div class="instructor-photo">
+          <img src="assets/images/speaker-akiko-web.jpg" alt="小山陽子（あきこ）">
+        </div>
+        <div class="instructor-body">
+          <p class="name">小山陽子（あきこ）</p>
+          <span class="role">発達っ子ママキャリアメンター</span>
+          <p>
+            IT企業・外資系製薬企業で正社員として勤務しながら、発達障がいの子を持つ母親のキャリア形成をサポートするメンターとして活動。次男がASD・軽度知的障がいがあり、その経験から生まれたサポートブックを通じて「伝わる」情報共有の大切さを実感し、同じ悩みを持つ保護者に向けて実践的なサポートを提供している。
+          </p>
+          <div class="instructor-tags">
+            <span class="tag">児童発達支援士</span>
+            <span class="tag">障がい者雇用サポーター</span>
+            <span class="tag">BCMA認定キャリアメンター®</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="apply">
+    <div class="wrap">
+      <div class="apply">
+        <div class="apply-visual">
+          <img src="assets/images/irasutoya-cheering-woman.png" alt="応援するガッツポーズの女性のイラスト">
+        </div>
+        <h2 class="section-title">お問い合わせ・お申し込み</h2>
+        <p>安心して過ごせる環境づくりにつながること — まずはお気軽にご相談ください</p>
+        <div class="cta-group">
+          <a class="cta-btn line" href="https://lin.ee/Wn8brCS" target="_blank" rel="noopener">公式LINEで申し込む</a>
+        </div>
+        <p class="apply-note">
+          公式LINE「発達っ子ママキャリアデザイン室」からお気軽にお問い合わせください😊
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    サポートブック作成支援サービス 💙
+    <div class="foot-brand">発達っ子ママキャリアデザイン室</div>
+    <div class="foot-links">
+      <a href="https://lin.ee/Wn8brCS" target="_blank" rel="noopener">公式LINE</a>
+    </div>
+  </footer>
+
+  <div class="sticky-cta">
+    <a class="cta-btn" href="https://lin.ee/Wn8brCS" target="_blank" rel="noopener">公式LINEで申し込む</a>
+  </div>
+
+</body>
+</html>
